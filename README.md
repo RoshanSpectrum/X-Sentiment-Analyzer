@@ -1,5 +1,7 @@
 # X-Sentiment-Analyzer
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1M-rAW9bjbpdXhU4pJyEuPn4L90JUZ2sL?usp=sharing)
+
 A Python Jupyter Notebook project that performs sentiment analysis on tweets and custom text inputs using **NLTK's VADER** (`SentimentIntensityAnalyzer`) and **Pandas**.
 
 ---
